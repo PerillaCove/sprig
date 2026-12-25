@@ -34,29 +34,29 @@ it("finances both projects with the same savings and returns to the chosen harve
   press("Year 3");
   press("Flip the Sprig");
   const story = host.querySelector("dialog")!;
-  const holding = () => story.querySelector("output")!.textContent;
-  expect(holding()).toContain("You");
+  const holding = () =>
+    story.querySelector("output")!.textContent?.split(/\s*[→·]\s*/);
+  expect(holding()).toEqual(["0.01sp", "You"]);
   expect(story.querySelector("a")?.href).toBe(
     "https://perillacove.com/writing/integrated-rotation/",
   );
-  for (const holder of [
-    "Grower",
-    "Craftsman",
-    "Craftsman",
-    "Grower",
-    "Railway builder",
-    "Railway builder",
-    "Grower",
-    "You",
+  for (const expected of [
+    ["You", "0.01sp", "Grower"],
+    ["Grower", "0.01sp", "Craftsman"],
+    ["0.01sp", "Craftsman"],
+    ["Craftsman", "0.01sp", "Grower"],
+    ["Grower", "0.01sp", "Railway builder"],
+    ["0.01sp", "Railway builder"],
+    ["Railway builder", "0.01sp", "Grower"],
+    ["Grower", "0.01sp", "You"],
   ]) {
     act(() => {
       vi.advanceTimersToNextTimer();
     });
-    expect(holding()).toContain("0.01sp");
-    expect(holding()).toMatch(new RegExp(`${holder}$`));
+    expect(holding()).toEqual(expected);
   }
   press("Replay");
-  expect(holding()).toContain("You");
+  expect(holding()).toEqual(["0.01sp", "You"]);
   act(() => {
     story.dispatchEvent(new Event("cancel", { cancelable: true }));
   });
