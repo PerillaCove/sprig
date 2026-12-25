@@ -19,10 +19,10 @@ license, and indicate any changes.
 ## PerillaCove
 
 Nikhil reserves all rights to his writings, the PerillaCove name, brand and
-logo, and the artwork on the reading card. Neither license covers these
-materials, the PerillaCove web app, its services or other software outside
-this repository. No trademark rights or endorsement are granted.
+logo, and the [market illustration](artwork/sprig-numeraire.png) shown in
+the README and on the reading card. This includes the Sprig Numeraire
+passage in the README.
 
-The README screenshots show Sprig inside PerillaCove. You may keep the
-screenshots intact with this README when redistributing Sprig. Their inclusion
-grants no separate rights to the reserved materials shown in them.
+Neither license covers these materials, the PerillaCove web app, its
+services or other software outside this repository. No trademark rights
+or endorsement are granted.
