@@ -1,0 +1,53 @@
+@font-face {
+  font-family: "Newsreader";
+  src: url("@fontsource-variable/newsreader/files/newsreader-latin-standard-normal.woff2")
+    format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2")
+    format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+*,
+::before,
+::after {
+  box-sizing: border-box;
+}
+body {
+  background: #061e20;
+  line-height: 1.5;
+}
+body,
+h1,
+p,
+button,
+input,
+th,
+td {
+  margin: 0;
+  padding: 0;
+}
+button,
+a,
+dialog {
+  font: inherit;
+  color: inherit;
+}
+button {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+a {
+  text-decoration: none;
+}
+svg {
+  display: block;
+}
+table {
+  border-collapse: collapse;
+}
